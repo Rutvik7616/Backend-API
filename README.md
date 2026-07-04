@@ -14,7 +14,6 @@ A NestJS appointment booking platform backend where business owners can offer se
 - [Project Structure](#project-structure)
 
 ---
-
 ## Prerequisites
 
 Ensure you have the following installed:
